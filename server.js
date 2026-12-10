@@ -61,6 +61,15 @@ app.get("/", (req, res) => {
 
 });
 
+// SIGNUP PAGE
+app.get("/signup.html", (req, res) => {
+    res.sendFile(path.join(__dirname, "signup.html"));
+});
+
+// SEARCH PAGE
+app.get("/search.html", (req, res) => {
+    res.sendFile(path.join(__dirname, "search.html"));
+});
 
 // ===========================
 // SIGNUP API
